@@ -1,0 +1,6 @@
+{
+  "name": "SplitWisely - Group Finance Manager",
+  "description": "Full-stack expense splitting and group finance manager featuring real-time debt simplification, multi-currency support, itemized splits, and payment settlements.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
